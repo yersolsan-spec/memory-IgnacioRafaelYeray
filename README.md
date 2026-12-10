@@ -1,4 +1,29 @@
 # Memory-M3
+
+## Grupo: IgnacioRafaelYeray
+
+**Integrantes:** Ignacio, Rafael y Yeray.
+
+### Cómo ejecutarlo
+```bash
+python -m pip install pygame
+python game.py --rows 4 --cols 4 --jugador "Tu Nombre"      # el juego
+python logic_student.py                                      # pruebas de la lógica, sin ventana
+python memory_stats_test.py                                  # pruebas de las estadísticas
+```
+
+### Qué hemos hecho
+- `logic_student.py`: `descubre_carta` y `resuelve_turno`.
+- `memory_stats.py`: las cinco funciones de estadísticas y la auxiliar `esta_terminada`.
+- `memory_stats_test.py`: una prueba por ejercicio con los resultados esperados del
+  README y `test_casos_extra`, con los casos de `PRUEBAS.md` que no salen en los datos
+  de ejemplo (empates, listas vacías, partidas sin terminar).
+- Las pruebas realizadas y sus resultados están anotados al final de `PRUEBAS.md`.
+- No hemos añadido extras al juego: no modificamos `memory_engine.py` ni `game.py`.
+
+---
+
+# Enunciado del hito
 En este tercer hito construiremos un juego de parejas clásico usando `pygame`, y le
 añadiremos **estadísticas de las partidas con el mismo formato que el examen práctico y
 que el Control 2**. El hito tiene dos partes:
